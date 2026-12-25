@@ -1,0 +1,9 @@
+node_modules/
+work/
+IMG_*
+src/ref*.jpg
+Collsuspina.html
+*.zip
+*.log
+.env*
+.DS_Store
