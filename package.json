@@ -1,0 +1,17 @@
+{
+  "name": "collsuspina",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "textures": "node surfaces.cjs",
+    "local": "node build.cjs --local"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild-wasm": "0.27.7"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}
